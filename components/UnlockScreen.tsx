@@ -86,8 +86,8 @@ export default function UnlockScreen({ onNext }: UnlockScreenProps) {
           >
             <div
               className={`relative rounded-2xl overflow-hidden transition-all duration-300 ${error
-                  ? "ring-2 ring-red-500/50"
-                  : "ring-1 ring-white/10 focus-within:ring-[#FFD700]/30"
+                ? "ring-2 ring-red-500/50"
+                : "ring-1 ring-white/10 focus-within:ring-[#FFD700]/30"
                 }`}
             >
               <div className="absolute left-4 top-1/2 -translate-y-1/2">
@@ -143,7 +143,7 @@ export default function UnlockScreen({ onNext }: UnlockScreenProps) {
         {/* Hint */}
         <p className="text-xs text-white/20 mt-6">
           {/* TODO: Ganti hint sesuai password yang kamu pilih */}
-          💡 Hint: Panggilan sayang kamu untuknya
+          💡 Harus eh tau sih password eh mn cayang
         </p>
       </motion.div>
     </motion.div>

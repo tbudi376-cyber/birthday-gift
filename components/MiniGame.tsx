@@ -100,7 +100,7 @@ export default function MiniGame({ onNext }: MiniGameProps) {
               <div className="flex items-center gap-2 mb-2">
                 <Gamepad2 size={20} className="text-[#E8A0BF]" />
                 <span className="text-sm font-medium text-[#E8A0BF]">
-                  Kuis Persahabatan
+                  Kuis Per aoan
                 </span>
               </div>
 
@@ -217,7 +217,7 @@ export default function MiniGame({ onNext }: MiniGameProps) {
               {score === QUESTIONS.length
                 ? "Sempurna! Kamu memang yang paling kenal aku! 💖"
                 : score > 0
-                  ? "Lumayan! Yang penting kita tetap sahabatan~ 😄"
+                  ? "Lumayan! Yang penting kita tetap ao~ 😄"
                   : "Yah kurang tepat! Tapi nggak papa, yang penting sayang~ 💕"}
             </p>
           </motion.div>

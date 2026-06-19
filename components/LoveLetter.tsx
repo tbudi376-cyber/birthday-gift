@@ -20,7 +20,7 @@ const LETTER_PARAGRAPHS = [
   "Terakhir kite betemu nga bilang banyak yang mau di ceritain ke ku. Maafin aku juge yek karne belum sempat untuk dengerin cerito dan keluh kesah nga belakangan ini",
   "Kalo emang perlu cerito atau ape tinggal cerito be yek yang di telpon juge dak pape aku dengerin. Pokok eh nga pasti bisa ngelewatin ini aku temenin ayang",
   "Selamat ulang tahun, sayangku. Semoga tahun ini membawa lebih banyak kebahagiaan, kesehatan, dan kejar mimpi-mimpi nga yang jadi kenyataan. 🎂",
-  "Dengan sepenuh hati,\n— Budi pulenn",
+  "Dengan sepenuh hati,\n— Ayang mu yg pulenn",
   // TODO: Ganti [Nama Kamu] dengan nama asli kamu 💌
 ];
 
