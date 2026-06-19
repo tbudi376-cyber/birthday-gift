@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* ============================================
+   🎫 Digital Scratch-Off Birthday Card
+   Tailwind CSS v4 Theme Configuration
+   ============================================ */
+
+@theme inline {
+  /* --- Color palette --- */
+  --color-background: #0f0a1e;
+  --color-foreground: #ffffff;
+  --color-gold: #ffd700;
+  --color-gold-dark: #daa520;
+  --color-rose: #e8a0bf;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+
+  /* --- Typography --- */
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-outfit), system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* ===== Global Styles ===== */
+
+html {
+  scroll-behavior: smooth;
+  overscroll-behavior: none;
+}
+
+body {
+  background: #0f0a1e;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* ===== Text selection ===== */
+
+::selection {
+  background: rgba(255, 215, 0, 0.3);
+  color: #ffffff;
+}
+
+/* ===== Interactive elements ===== */
+
+button,
+[role="button"] {
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: pointer;
+}
+
+/* ===== Prevent pull-to-refresh and overscroll on mobile ===== */
+
+body {
+  overscroll-behavior-y: contain;
+}
